@@ -1,11 +1,11 @@
 {
   "configs": {
     "repository": "https://github.com/edugis-org/webmapx-configs.git",
-    "commit": "9329c8509df24d4aaff040354bc82aeffb650b4a"
+    "commit": "a1a5f0ef7d01c831c1d90e60c9f8018ccb0a7c68"
   },
   "webmapx": {
     "repository": "https://github.com/edugis-org/webmapx.git",
-    "commit": "d6e05da9a1092c3c2ae329b3b751f2e59d34ffc3"
+    "commit": "a0d6b9ea5c5a9c9d046f17e2ad385242b6323c2e"
   },
-  "publishedAt": "2026-11-18T00:59:47.347Z"
+  "publishedAt": "2026-11-22T16:53:25.229Z"
 }
