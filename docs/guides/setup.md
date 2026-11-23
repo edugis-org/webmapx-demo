@@ -72,6 +72,15 @@ from the shared layer repository or from a WMS, WMTS, Esri or XYZ service URL.
 are the layers switched on when the map opens — top of the list is top of the
 map.
 
+A layer from a **Portolan** catalog (Portolan NL, the EduGIS library, PolderGIS
+publications) has a style choice beside **+ Add**. *Publisher style* draws it
+the way its publisher styled it, and keeps following that style when the
+dataset is republished. *Own style (editable copy)* copies the publisher's
+default style into your config, where you can change colours and filters; from
+then on the style is yours and later changes by the publisher are not picked
+up. Either way the data itself stays the publisher's current version. If a
+layer cannot be added, a message at the bottom of the page says why.
+
 ## Map
 
 The **Map** tab sets where the map starts: engine, centre, zoom, bearing, pitch
