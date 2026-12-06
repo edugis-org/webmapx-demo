@@ -42,6 +42,18 @@ already drew, it jumps there and shows a marker. Use snapping when two shapes
 should share the same border. Hold **Alt** to skip snapping for one point, or
 use the toggle to switch snapping off.
 
+You can also **edit a layer that is already on the map**. The panel lists them
+in two groups, and the group decides what **Edit** does:
+
+- **Your own layers** are listed with the layers you drew, under a heading such
+  as **My polygon layers**: a file you dropped on the map, a layer you added
+  from a URL, or an analysis result. **Edit** changes that layer in place. It
+  keeps its name, style, and place in the legend. The trash button removes it
+  from the map.
+- **Catalog layers** come with the map. **Edit a copy** makes a copy you can
+  change and hides the original. The original stays the same for every other
+  visitor, and you can compare the two.
+
 **Undo and redo** work while drawing and after. In an unfinished shape, undo
 removes the last point. After a shape is finished, undo opens it again so you
 can keep editing its points.
@@ -64,6 +76,10 @@ Useful keys while drawing:
   unfinished shape, feature by feature outside one.
 - **Alt** (held): skip snapping for the point you are about to place.
 - **Delete** / **Backspace**: remove the selected point.
+- **Escape**: cancel what you are in the middle of, one step per press. It
+  first cancels a new attribute or an attribute rename, then closes the
+  attributes dialog or the edit-a-copy question, then cancels a layer rename.
+  Only when none of these is open does Escape close the panel.
 
 Every feature gets an `id` and a `name` unless you remove them.
 

@@ -39,6 +39,11 @@ Closing the panel leaves the map at the level you chose, so you can measure,
 query or print it. The legend follows the slider: "Sea", "Dry sea floor" and
 "As today".
 
+A color or opacity you give one of these in the legend belongs to that state,
+not to a patch of map. Make "Dry sea floor" brown and every area that falls dry
+is brown, however far you move the slider. The panel's own key shows your
+colors, and a permalink carries them.
+
 Not for navigation: coastal land heights are only indicative.
 
 ## embed
@@ -56,6 +61,17 @@ read with HTTP range requests, so any static host serves it — but copy it to
 your own host: GitHub release downloads are not readable by a browser. The data
 are CC BY 4.0; credit EduGIS and GEBCO.
 
+`transparency` (0 to 100, as on the legend slider) sets how see-through the
+layer the tool adds is. For example, `65` draws it at 35% opacity, so the
+basemap shows through the sea. A layer the tool adopts keeps its own
+transparency.
+
+```json
+"tools": {
+  "sealevel": { "transparency": 65 }
+}
+```
+
 A `coastal-zones` layer already on the map is adopted rather than added
 again. The tool never takes it from the catalog: which format to load is the
 engine's to decide, not the config's.
@@ -63,7 +79,7 @@ engine's to decide, not the config's.
 ## extend
 
 The layer is split once into one sublayer per `flood_level` class, each with a
-constant colour, and a move rewrites only the classes that change role. A
+constant color, and a move rewrites only the classes that change role. A
 single data-driven `fill-color` expression was re-evaluated for every feature
 of every loaded tile on each move: about 335 ms per step against 32 ms now.
 

@@ -20,7 +20,8 @@ It has two modes:
 
 - **Hover**: move the pointer and the panel follows it, reading the vector
   features under the cursor. Nothing is committed. You are browsing.
-- **Pinned**: click, and that location is held. The panel stops following the
+- **Pinned**: click, and that location is held and marked with an information
+  marker, whose tip sits exactly on that point. The panel stops following the
   pointer, so you can read it, scroll it, and select the text. Clicking the
   same place again, **Unpin**, or **Escape** lets go of it and returns to
   hovering.
@@ -36,7 +37,8 @@ map coded values to labels. For example, `pop_est` can be shown as population.
 
 ## use
 
-1. Open the info tool from the toolbar.
+1. Open the info tool from the toolbar. While it is open the pointer is a
+   crosshair, whose center is exactly the spot a click asks about.
 2. Move over the map. The panel shows the features under the pointer, layer by
    layer.
 3. Click to pin a location. The panel holds still so you can read and copy it.

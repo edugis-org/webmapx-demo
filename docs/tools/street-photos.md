@@ -55,7 +55,8 @@ If the config has a Google key, **Photos from** switches between the services.
 ## embed
 
 Add `street-photos` to a toolbar. Panoramax then works with no further
-configuration. The older name `panoramax` is still accepted.
+configuration. The older name `panoramax` is no longer accepted: rename it in
+your config.
 
 To offer Google Street View, give the tool a key:
 
