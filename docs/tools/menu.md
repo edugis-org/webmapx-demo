@@ -18,7 +18,8 @@ entry, as a **list with submenus**, a back button, and a breadcrumb.
 Use Menu when there are enough tools to need names and groups. Unlike Toolbox,
 Menu keeps nested groups.
 
-From eight entries it also offers **search across levels**.
+From eight entries it also offers **search across levels**. The search box
+stays at the top while the list scrolls.
 
 It supports keyboard navigation: arrows, Home and End, left, and right for
 submenus, and Escape to close the panel.

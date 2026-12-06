@@ -24,9 +24,14 @@ as its own layer, so it can be measured, analyzed, or buffered.
 ## use
 
 1. Open search and type. Results appear as you go.
-2. Pick one. The map moves to the result, framed on the geometry rather than
+2. Point at a result, or Tab to it, to preview it on the map.
+   Pick one and the map moves to it, framed on the geometry rather than
    centered on a point.
-3. Where pinning is enabled, the result stays on the map and appears in the
+3. The result you picked stays highlighted on the map while you point at the
+   others. It
+   goes when you pick another result, run a new search, clear the search, or
+   close the tool.
+4. Where pinning is enabled, the result stays on the map and appears in the
    legend like any other layer.
 
 Nominatim is a shared public service with a usage policy: it is for occasional
