@@ -1,4 +1,5 @@
 ---
+config: config/docs/tools/filter.json
 tagline: Shows only the features of a layer that meet your conditions.
 status: stable
 audience: [interactive, embedder, developer]
